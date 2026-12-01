@@ -139,25 +139,6 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE=Orchard Hill-WPD:geo:41.7321
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:B
-DESCRIPTION:Arrival: 30 minutes in advance\nGame Type: Away\nUniform: Blac
- k\nOpponent: Northern Indiana Express ECNL RL B2012/13\n
-DTEND;TZID=America/New_York:20261101T143000
-DTSTAMP:20261130T203320Z
-DTSTART;TZID=America/New_York:20261101T130000
-GEO:41.642939;-85.717639
-LOCATION:Bontrager Fields - Field D \n58755 Co Rd 37\, Middlebury\, IN 465
- 40
-ORGANIZER;CN=Roadrunners Soccer Club:mailto:roadrunners.soccer@gmail.com
-SEQUENCE:1793070436
-STATUS:CONFIRMED
-SUMMARY:[B] Roadrunners SC ECNL RL B2012/13 (U14) @ Northern Indiana Expre
- ss ECNL RL B2012/13
-UID:4:SprocketSports-3305696
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE=Bontrager Fields - Field D:g
- eo:41.6429394\,-85.7176391
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:B
 DESCRIPTION:Field: (Full Field)\, East (7v7)\, West Field (9v9)\nArrival: 
  30 minutes in advance\nGame Type: Home\nUniform: Yellow\nOpponent: Chicag
  o City SC ECNL RL B2012/13\n
