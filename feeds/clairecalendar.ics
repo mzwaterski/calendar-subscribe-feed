@@ -2192,216 +2192,240 @@ UID:6:10c757b0-a805-482a-9b9d-b566a5b3d239
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768480%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261117T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20261116T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768480@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768523%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20261120T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192404Z
 DTSTART:20261120T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192404Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697044
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768523@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768482%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261201T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20261130T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768482@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768525%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20261204T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192437Z
 DTSTART:20261204T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192437Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697077
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768525@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261108T221205Z
 DESCRIPTION:Game: U16/17 Premier Girls vs UESC\nLocation: Romeoville Athle
  tic & Event Center\n55 Phelps Ave\, Romeoville\, IL 60446\, USA\nDuration
  : 1 hour\nArrival: 15 minutes early\nLink: https://link.teamsnapone.com/j
  8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D3057053%26t
  eam_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261206T170000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261108T221233Z
 DTSTART:20261206T160000Z
 GEO:41.652546;-88.082695
 LAST-MODIFIED:20261108T221233Z
 LOCATION:Romeoville Athletic & Event Center\n55 Phelps Ave\, Romeoville\, 
  IL 60446\, USA
+SEQUENCE:1794175953
 STATUS:CONFIRMED
 SUMMARY:[Mo] Game: U16/17 Premier Girls vs UESC (Arrive 15 minutes early)
 UID:3:event-3057053@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768483%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261208T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20261207T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768483@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
-DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
- age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
- n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
- ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768526%26team_id%3D019e7f6d-7e6b-7c3
- 6-af46-9c95d148b221
+CREATED:20261022T192044Z
+DESCRIPTION:CANCELED: Practice: U16/17 Premier Girls Winter Practice\nLoca
+ tion: Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, US
+ A\nDuration: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?dee
+ p_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768526%26team_id%3D019e7f6
+ d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261211T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261211T002131Z
 DTSTART:20261211T013000Z
 GEO:41.850783;-88.078068
-LAST-MODIFIED:20261022T192502Z
+LAST-MODIFIED:20261211T002131Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
-STATUS:CONFIRMED
-SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
+SEQUENCE:1796948491
+STATUS:CANCELLED
+SUMMARY:[Mo] CANCELED: Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768526@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768484%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261215T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20261214T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768484@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768527%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20261218T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192531Z
 DTSTART:20261218T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192531Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697131
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768527@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768485%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261222T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20261221T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768485@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768486%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20261229T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20261228T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768486@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261108T221332Z
 DESCRIPTION:Game: U16/17 Premier Girls vs Rush Oswego\nLocation: Romeovill
  e Athletic & Event Center\n55 Phelps Ave\, Romeoville\, IL 60446\, USA\nD
  uration: 1 hour\nArrival: 15 minutes early\nLink: https://link.teamsnapon
  e.com/j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D3057
  063%26team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270103T144500Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261108T221447Z
 DTSTART:20270103T134500Z
 GEO:41.652546;-88.082695
 LAST-MODIFIED:20261108T221447Z
 LOCATION:Romeoville Athletic & Event Center\n55 Phelps Ave\, Romeoville\, 
  IL 60446\, USA
+SEQUENCE:1794176087
 STATUS:CONFIRMED
 SUMMARY:[Mo] Game: U16/17 Premier Girls vs Rush Oswego (Arrive 15 minutes 
  early)
@@ -2409,54 +2433,60 @@ UID:3:event-3057063@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768487%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270105T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270104T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768487@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768530%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270108T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192557Z
 DTSTART:20270108T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192557Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697157
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768530@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261108T221421Z
 DESCRIPTION:Game: U16/17 Premier Girls vs Ajax FC\nLocation: Romeoville At
  hletic & Event Center\n55 Phelps Ave\, Romeoville\, IL 60446\, USA\nDurat
  ion: 1 hour\nArrival: 15 minutes early\nLink: https://link.teamsnapone.co
  m/j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D3057067%
  26team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270110T161500Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261108T221421Z
 DTSTART:20270110T151500Z
 GEO:41.652546;-88.082695
 LAST-MODIFIED:20261108T221421Z
 LOCATION:Romeoville Athletic & Event Center\n55 Phelps Ave\, Romeoville\, 
  IL 60446\, USA
+SEQUENCE:1794176061
 STATUS:CONFIRMED
 SUMMARY:[Mo] Game: U16/17 Premier Girls vs Ajax FC (Arrive 15 minutes earl
  y)
@@ -2464,144 +2494,160 @@ UID:3:event-3057067@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768488%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270112T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270111T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768488@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768531%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270115T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192622Z
 DTSTART:20270115T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192622Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697182
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768531@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768489%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270119T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270118T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768489@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768532%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270122T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192649Z
 DTSTART:20270122T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192649Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697209
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768532@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261108T221532Z
 DESCRIPTION:Game: U16/17 Premier Girls vs UESC\nLocation: Romeoville Athle
  tic & Event Center\n55 Phelps Ave\, Romeoville\, IL 60446\, USA\nDuration
  : 1 hour\nArrival: 15 minutes early\nLink: https://link.teamsnapone.com/j
  8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D3057074%26t
  eam_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270124T213000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261108T221532Z
 DTSTART:20270124T203000Z
 GEO:41.652546;-88.082695
 LAST-MODIFIED:20261108T221532Z
 LOCATION:Romeoville Athletic & Event Center\n55 Phelps Ave\, Romeoville\, 
  IL 60446\, USA
+SEQUENCE:1794176132
 STATUS:CONFIRMED
 SUMMARY:[Mo] Game: U16/17 Premier Girls vs UESC (Arrive 15 minutes early)
 UID:3:event-3057074@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768490%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270126T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270125T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768490@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768533%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270129T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192712Z
 DTSTART:20270129T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192712Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697232
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768533@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261108T221645Z
 DESCRIPTION:Game: U16/17 Premier Girls vs Aurora Eagles\nLocation: Romeovi
  lle Athletic & Event Center\n55 Phelps Ave\, Romeoville\, IL 60446\, USA\
  nDuration: 1 hour\nArrival: 15 minutes early\nLink: https://link.teamsnap
  one.com/j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D30
  57083%26team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270131T204500Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261108T221645Z
 DTSTART:20270131T194500Z
 GEO:41.652546;-88.082695
 LAST-MODIFIED:20261108T221645Z
 LOCATION:Romeoville Athletic & Event Center\n55 Phelps Ave\, Romeoville\, 
  IL 60446\, USA
+SEQUENCE:1794176205
 STATUS:CONFIRMED
 SUMMARY:[Mo] Game: U16/17 Premier Girls vs Aurora Eagles (Arrive 15 minute
  s early)
@@ -2609,54 +2655,60 @@ UID:3:event-3057083@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768491%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270202T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270201T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768491@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768534%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270205T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192738Z
 DTSTART:20270205T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192738Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697258
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768534@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261108T221738Z
 DESCRIPTION:Game: U16/17 Premier Girls vs Rush Oswego\nLocation: Romeovill
  e Athletic & Event Center\n55 Phelps Ave\, Romeoville\, IL 60446\, USA\nD
  uration: 1 hour\nArrival: 15 minutes early\nLink: https://link.teamsnapon
  e.com/j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D3057
  117%26team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270207T144500Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261108T221738Z
 DTSTART:20270207T134500Z
 GEO:41.652546;-88.082695
 LAST-MODIFIED:20261108T221738Z
 LOCATION:Romeoville Athletic & Event Center\n55 Phelps Ave\, Romeoville\, 
  IL 60446\, USA
+SEQUENCE:1794176258
 STATUS:CONFIRMED
 SUMMARY:[Mo] Game: U16/17 Premier Girls vs Rush Oswego (Arrive 15 minutes 
  early)
@@ -2664,114 +2716,127 @@ UID:3:event-3057117@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768492%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270209T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270208T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768492@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768535%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270212T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192802Z
 DTSTART:20270212T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192802Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697282
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768535@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768493%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270216T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270215T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768493@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768536%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270219T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192824Z
 DTSTART:20270219T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192824Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697304
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768536@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T191841Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Nape
  rville Yard Indoor Sports Complex\n1607 Legacy Cir\, Naperville\, IL 6056
  3\, USA\nDuration: 1 hour 30 minutes\nLink: https://link.teamsnapone.com/
  j8yu/lti6qv3a?deep_link_value=tsone%3A%2F%2Fevent%3Fevent_id%3D2768494%26
  team_id%3D019e7f6d-7e6b-7c36-af46-9c95d148b221
 DTEND:20270223T000000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T191841Z
 DTSTART:20270222T223000Z
 GEO:41.799866;-88.130227
 LAST-MODIFIED:20261022T191841Z
 LOCATION:Naperville Yard Indoor Sports Complex\n1607 Legacy Cir\, Napervil
  le\, IL 60563\, USA
+SEQUENCE:1792696721
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768494@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261022T192044Z
 DESCRIPTION:Practice: U16/17 Premier Girls Winter Practice\nLocation: Vill
  age Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, USA\nDuratio
  n: 1 hour\nLink: https://link.teamsnapone.com/j8yu/lti6qv3a?deep_link_val
  ue=tsone%3A%2F%2Fevent%3Fevent_id%3D2768537%26team_id%3D019e7f6d-7e6b-7c3
  6-af46-9c95d148b221
 DTEND:20270226T023000Z
-DTSTAMP:20261108T221825Z
+DTSTAMP:20261022T192843Z
 DTSTART:20270226T013000Z
 GEO:41.850783;-88.078068
 LAST-MODIFIED:20261022T192843Z
 LOCATION:Village Green Church\n200 S Lambert Rd\, Glen Ellyn\, IL 60137\, 
  USA
+SEQUENCE:1792697323
 STATUS:CONFIRMED
 SUMMARY:[Mo] Practice: U16/17 Premier Girls Winter Practice
 UID:3:event-2768537@teamsnapone.com
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Mo
+CREATED:20261108T221825Z
 DESCRIPTION:Game: U16/17 Premier Girls vs Aurora Eagles\nLocation: Romeovi
  lle Athletic & Event Center\n55 Phelps Ave\, Romeoville\, IL 60446\, USA\
  nDuration: 1 hour\nArrival: 15 minutes early\nLink: https://link.teamsnap
@@ -2784,6 +2849,7 @@ GEO:41.652546;-88.082695
 LAST-MODIFIED:20261108T221825Z
 LOCATION:Romeoville Athletic & Event Center\n55 Phelps Ave\, Romeoville\, 
  IL 60446\, USA
+SEQUENCE:1794176305
 STATUS:CONFIRMED
 SUMMARY:[Mo] Game: U16/17 Premier Girls vs Aurora Eagles (Arrive 15 minute
  s early)
